@@ -1,4 +1,4 @@
-let num=56789;
+let num=34567;
 let rev=0;
 
 while(num>0){
